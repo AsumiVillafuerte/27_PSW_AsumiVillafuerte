@@ -73,6 +73,6 @@ public class CalificacionTest {
         Calificacion calificacion = new Calificacion();
         double promedio = calificacion.calcularPromedio(12, 13, 14);
         System.out.println("Notas: 12, 13, 14 → Esperado: 13");
-        assertEquals(17.0, promedio);
+        assertEquals(13.0, promedio);
     }
 }
